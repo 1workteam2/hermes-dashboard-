@@ -1,2 +1,2 @@
-# hermes-dashboard-
+# hermes-copilot
 hermes operations 
